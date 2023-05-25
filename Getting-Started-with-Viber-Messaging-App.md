@@ -2,4 +2,6 @@
 
 # Set up the Viber app
 
-# Type your first message
+# Connect with friends
+
+# Chat / Call a friend
